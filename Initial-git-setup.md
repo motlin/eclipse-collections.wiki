@@ -44,6 +44,13 @@ git config --global alias.ri 'rebase --interactive --autosquash'
 git config --global alias.l 'log --oneline --graph --decorate --all'
 git config --global alias.ll 'log --oneline --graph --decorate'
 git config --global alias.f 'fetch --all --prune'
+
+git config --global alias.gl "log --graph --decorate --date=short --format=format:'%C(yellow)%h%C(reset) %C(blue)%ad%C(reset)%C(auto)%d%C(reset) %C(normal)%s%C(reset) %C(magenta)%an%C(reset)'"
+git config --global alias.ga "log --graph --decorate --date=short --format=format:'%C(yellow)%h%C(reset) %C(blue)%ad%C(reset)%C(auto)%d%C(reset) %C(normal)%s%C(reset) %C(magenta)%an%C(reset)' --all"
+git config --global alias.l "log --graph --decorate --date=short --format=format:'%C(yellow)%h%C(reset) %C(blue)%ad%C(reset)%C(auto)%d%C(reset) %C(normal)%s%C(reset) %C(magenta)%an%C(reset)' --all"
+git config --global alias.gb "log --graph --decorate --date=short --format=format:'%C(yellow)%h%C(reset) %C(blue)%ad%C(reset)%C(auto)%d%C(reset) %C(normal)%s%C(reset) %C(magenta)%an%C(reset)' --branches"
+git config --global alias.m 'mergetool --no-prompt --tool=vimdiff'
+git config --global alias.detach 'checkout --detach'
 ```
 
 ### Branch settings
